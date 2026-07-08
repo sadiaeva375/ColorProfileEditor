@@ -1,70 +1,38 @@
-# Getting Started with Create React App
+# Color Profile Editor
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A web-based softproofing tool that allows artists to preview how their RGB images will look when converted to CMYK, based on a selected ICC color profile. Accessible on desktop, tablet, and mobile.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Upload an RGB image and detect its embedded ICC color profile automatically
+- Select a CMYK ICC profile to preview the color conversion
+- Synchronized zoom and scroll across both the original and preview panels
+- Fully responsive — all features available on desktop, tablet, and phone
 
-### `npm start`
+## Status
+In development
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech Stack
+- React
+- CSS Modules
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Asset Credits
 
-### `npm test`
+### Font Credits
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+This app uses the following custom font:
 
-### `npm run build`
+#### Monogram
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+[Monogram](https://datagoblin.itch.io/monogram) is a free and Creative Commons Zero pixel font, made by Vinícius Menézio (@vmenezio).
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ICC Profile Credits
 
-### `npm run eject`
+This app includes ICC color profiles from the following sources:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Fogra51 (PSO Coated v3)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Provided by [European Color Initiative (ECI)](https://eci.org/) with permission of Heidelberger Druckmaschinen AG. 
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+License (per [ICC Profile Registry](https://registry.color.org/profile-registry/PSOcoated_v3)): May be used, embedded and exchanged without restriction. May not be distributed, sold or altered without written permission of ECI European Color Initiative.

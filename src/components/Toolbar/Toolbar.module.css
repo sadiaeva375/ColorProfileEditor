@@ -1,0 +1,23 @@
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 16px;
+  border: 1px solid gray;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* On mobile/tablet, hide/show based on activePanel */
+@media (max-width: 768px) {
+  .hiddenMobile {
+    display: none;
+  }
+
+  .activeMobile {
+    display: flex;
+  }
+}
